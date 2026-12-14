@@ -1,8 +1,8 @@
-# Nix
-result
-result-*
-
-# Local Tooling
-.direnv/
-.envrc.local
-.pre-commit-config.yaml
+/target
+/.devenv
+/.devenv.flake.nix
+/web/pkg
+/web/assets
+/.cache
+/cache
+/data
