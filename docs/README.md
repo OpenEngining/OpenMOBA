@@ -35,18 +35,23 @@ OpenMOBA is a high-performance, data-driven MOBA (Multiplayer Online Battle Aren
 ### Building and Running
 
 1. **Generate Assets:**
+
    ```bash
    just assets
    ```
+
    This generates procedural test assets into `web/assets`.
 
 2. **Run Server and Web Client:**
+
    ```bash
    just server
    ```
+
    Open `http://localhost:7777` in your browser.
 
 3. **Run Tests:**
+
    ```bash
    just check
    ```
