@@ -5,6 +5,21 @@ insert_final_newline = true
 trim_trailing_whitespace = true
 indent_style = tab
 
-[*.{nix,yml,yaml,cff}]
+[*.{nix,yml,yaml,cff,html,css,toml}]
 indent_style = space
 indent_size = 2
+
+[*.rs]
+indent_style = space
+indent_size = 4
+
+[justfile]
+indent_style = space
+indent_size = 4
+
+[*.md]
+indent_style = unset
+
+[*.lock]
+indent_style = unset
+insert_final_newline = unset
