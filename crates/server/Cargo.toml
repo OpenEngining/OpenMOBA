@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-argon2 = "0.5"
+argon2 = "0.6"
 asset = { path = "../asset" }
 axum = { version = "0.8", features = ["ws"] }
 futures = "0.3"
