@@ -5,5 +5,5 @@ edition = "2024"
 
 [dependencies]
 asset = { path = "../asset" }
-glam = "0.30"
+glam = "0.34"
 protocol = { path = "../protocol" }
