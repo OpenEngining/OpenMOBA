@@ -6,3 +6,8 @@
 /.cache
 /cache
 /data
+result
+result-*
+.direnv/
+.envrc.local
+.pre-commit-config.yaml
