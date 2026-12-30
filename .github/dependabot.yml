@@ -19,3 +19,13 @@ updates:
       default-days: 3
     commit-message:
       prefix: "update(actions)"
+
+  - package-ecosystem: "cargo"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    open-pull-requests-limit: 255
+    cooldown:
+      default-days: 3
+    commit-message:
+      prefix: "update(cargo)"
